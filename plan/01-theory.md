@@ -195,15 +195,15 @@ For this project, we're building HTTP/1.0, which is simpler!
 ---
 
 ## Study Checklist
-- [ ] Understand TCP connection lifecycle
-- [ ] Know Node.js net module basics
-- [ ] Can explain HTTP request format
-- [ ] Can explain HTTP response format
-- [ ] Understand CRLF line endings
-- [ ] Know how Content-Length works
-- [ ] Understand why buffering is needed
-- [ ] Familiar with common status codes
-- [ ] Know common HTTP headers
+- [X] Understand TCP connection lifecycle
+- [X] Know Node.js net module basics
+- [X] Can explain HTTP request format
+- [X] Can explain HTTP response format
+- [X] Understand CRLF line endings
+- [X] Know how Content-Length works
+- [X] Understand why buffering is needed
+- [X] Familiar with common status codes
+- [X] Know common HTTP headers
 
 ---
 
